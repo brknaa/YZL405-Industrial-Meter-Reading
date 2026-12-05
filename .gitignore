@@ -1,0 +1,15 @@
+# Sanal ortam ve önbellek
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Büyük veri setleri ve videolar
+data/
+*.mp4
+*.avi
+*.mkv
+*.zip
+
+# Eğitim ara çıktıları
+runs/
